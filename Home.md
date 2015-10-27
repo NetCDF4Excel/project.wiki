@@ -46,7 +46,7 @@ Just download the add-in setup, ([Download page](https://github.com/NetCDF4Excel
 
 
 ## Main functionnalities
-[Functionnalities](<./Functionnalities>.)
+[Functionnalities](./Functionnalities)
 
 Reading an entire NetCDF file
 
