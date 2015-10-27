@@ -13,7 +13,7 @@ For developers, the open-source (GPL V3 license) can be downloaded directly or c
 
 ## The NetCDF add-in
 
-This add-in is written in VBA 6.0 (so it won't work with Office 2010 64 bits) and is designed for Excel 2007 running with the Microsoft Windows operating system.
+This add-in is written in VBA 6.0 and is designed for Excel 2007 and further running with the Microsoft Windows operating system.
 
 It allows to open NetCDF data (classical format, versions 3.x) with Excel for read / write access. Nevertheless, please remind that you will always be limited by Excel's own memory limitations, i.e. trying to open huge data files may result in crashing Excel...
 Supported structures and Types
