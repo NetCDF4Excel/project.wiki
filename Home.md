@@ -19,27 +19,26 @@ It allows to open NetCDF data (classical format, versions 3.x) with Excel for re
 Supported structures and Types
 
 ## Supported data structures
-
-    Values
-    Vectors with dimension length up to 1,048,576
-    Numerical Matrices with up to N dimensions : at least dimension N (or N-1) should be less than 16,384 AND the product of the other dimensions should be less than 1,048,576 divided by dimension N (or N-1)
-    Character Matrices with up to 4 dimensions (the last one has to be the - constant - number of characters of the strings) 
+   *  Values
+   *  Vectors with dimension length up to 1,048,576
+   *  Numerical Matrices with up to N dimensions : at least dimension N (or N-1) should be less than 16,384 AND the product of the other dimensions should be less than 1,048,576 divided by dimension N (or N-1)
+   *  Character Matrices with up to 4 dimensions (the last one has to be the - constant - number of characters of the strings) 
 
 ## Supported data types
 
-    NC_BYTE (the equivalent of the C type « signed char »)
-    NC_SHORT
-    NC_INT
-    NC_FLOAT
-    NC_DOUBLE
-    NC_CHAR (be careful : NetCDF character strings are stored in fixed length vectors) 
+   * NC_BYTE (the equivalent of the C type « signed char »)
+   * NC_SHORT
+   * NC_INT
+   * NC_FLOAT
+   * NC_DOUBLE
+   * NC_CHAR (be careful : NetCDF character strings are stored in fixed length vectors) 
 
 ## Supported platforms
 
-    Windows XP 32 bits
-    Windows Vista 32 bits
-    Windows Seven 32 and 64 bits
-    Windows 8 32 and 64 bits 
+   * Windows XP 32 bits
+   * Windows Vista 32 bits
+   * Windows Seven 32 and 64 bits
+   * Windows 8 32 and 64 bits 
 
 ## Installing the software
 
