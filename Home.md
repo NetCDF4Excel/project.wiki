@@ -43,7 +43,14 @@ Supported structures and Types
 ## Installing the software
 
 Just download the add-in setup, ([Download page](https://github.com/NetCDF4Excel/project/releases)).Execute the installer, accept the license agreement and that's all. You should then have a short-cut on your desktop allowing you to launch an empty Excel workbook including the add-in.
+
+
+## Main functionnalities
+[Functionnalities]()
+
 Reading an entire NetCDF file
+
+
 
 In the NetCDF menu, select « Open File » , then browse to the desired nc file. DON'T TRY TO USE THE NATIVE EXCEL "OPEN FILE" MENU, IT JUST WON'T WORK!
 Reading a specific variable or a slice of variable in a NetCDF file
