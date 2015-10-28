@@ -1,2 +1,2 @@
-[Presentation]([./Presentation])
-[Functionnalities]([./Functionnalities])
+[Presentation](./Presentation)
+[Functionnalities](./Functionnalities)
