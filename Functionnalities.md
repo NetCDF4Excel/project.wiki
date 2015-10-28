@@ -1,6 +1,7 @@
 # Main functionalities availables
-[Extract header](Extract header)
-[Open entire file](Open entire file)
+[Open](./Functionnalities#open)
+[Add/delete](./Functionnalities#Add/delete)
+[Save](./Functionnalities#save)
 
 
 ## Open
