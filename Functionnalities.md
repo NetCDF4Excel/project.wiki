@@ -1,7 +1,7 @@
 # Main functionalities availables
 [Open](./Functionnalities#open)
 
-[Add/delete](./Functionnalities#Add/delete)
+[Add/delete](./Functionnalities#add/delete)
 
 [Save](./Functionnalities#save)
 
