@@ -1,4 +1,8 @@
 # Main functionalities availables
+[Extract header](Extract header)
+[Open entire file](Open entire file)
+
+
 
 ### Extract header
 In the NetCDF menu, select "Open","Extract header". It only opens the ncfile header in Excel : definition of the variables, dimensions and variables.
