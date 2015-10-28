@@ -1,4 +1,4 @@
-# Main functionalities availables
+
 [Open](./Functionnalities#open)
 
 [Add/delete](./Functionnalities#adddelete)
