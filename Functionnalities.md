@@ -37,7 +37,7 @@ The variables using the filtered dimension will be loaded in Excel only for the 
 
 NB: this filter function does not enables you to save the modifications done in Excel in the NetCDF file you have loaded.
 
-## Add/delete
+## Add/delete 
 ### New Empty file
 You can create an empty Workbook, respecting the NetCDF representation. 
 In the NetCDF menu, select «Add/delete», "New empty file". 
@@ -62,7 +62,7 @@ You can use it with an existing NetCDF file you have loaded in Excel or with an 
 In the NetCDF menu, select «Add/delete», "delete  dimension" or "delete variable".
 It deletes selected variable or dimension in the Excel workbook.
 
-## Save
+## Save 
 ## Create a New file
 In the NetCDF menu, select «Save», "Create a new file" and chose the emplacement of the file you want to create.
 
