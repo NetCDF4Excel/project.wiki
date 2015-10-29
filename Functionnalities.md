@@ -20,12 +20,6 @@ In the NetCDF menu, select «Open», "Open file subset", browse to the desired N
 
 It is possible to select a slice of dimensions. Instead of reading the whole [1,N] dimension, with N the length of dimension, you can choose to read the [m1,m2] slice of the dimension for all the variables using this dimension.
 
-### Open file subset
-This functionnality is useful for big files with large dimensions or a lot of variables, which can be slow to open.
-
-In the NetCDF menu, select «Open», "Open file subset" , browse to the desired nc file and select the variables you want to read. 
-
-It is also possible to select a slice of a dimension. Instead of reading the whole [1,N] dimension, with N the length of dimension. It will load the [m1,m2] slice of the dimension for all the variables using this dimension.
 
 ### Filter file
 In the NetCDF menu, select «Open», "Filter file", browse to the desired NetCDF file and select the variables you want to read. 
