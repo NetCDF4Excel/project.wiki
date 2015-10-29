@@ -44,4 +44,5 @@ Supported structures and Types
 
 Just download the add-in setup, ([Download page](https://github.com/NetCDF4Excel/project/releases)).Execute the installer, accept the license agreement and that's all. You should then have a short-cut on your desktop allowing you to launch an empty Excel workbook including the add-in.
 
-
+## Installing the software
+Volunteers to contribute are welcome. Please contact netcdf4xl@gmail.com.
